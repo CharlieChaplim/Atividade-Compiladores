@@ -1,0 +1,10 @@
+start;
+nome nota;
+nota <5;
+nota =10;
+
+//Oi
+
+/* Teste */
+
+# Ultima
